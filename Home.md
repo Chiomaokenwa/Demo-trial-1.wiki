@@ -1,3 +1,6 @@
+# Table Of Content 
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#My-Topic-subtitle)
 # Heading 1
 I can write a task oriented documentation on how to upload a video on Instagram 
 
@@ -8,6 +11,8 @@ I can write a task oriented documentation on how to upload a video on Instagram
 ## Heading 2
 
 ### Heading 3
+![Screenshot_20250921-160204](https://github.com/user-attachments/assets/2a4ae6a5-c7d1-4a0d-8acc-64ac422229ee)
+
 
 
 Welcome to the Demo-trial-1 wiki!
